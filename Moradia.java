@@ -25,6 +25,13 @@ public class Moradia {
         qtdeMoradores++;
     }
 
+    public void removerMorador(Pessoa pessoa){
+        pessoa.desvincularMoradia(this);
+        qtdeMoradores--;
+    }
+
+    
+
     public int getQtdeMoradores() {
         return qtdeMoradores;
     }
@@ -41,4 +48,6 @@ public class Moradia {
     public String resumo() {
         return tipo() + " em " + endereco + " (" + tamanho + " m², " + qtdeMoradores + " morador(es))";
     }
+
+    // moradia.resumo() = "Moradia em Rua A, 10 (120 m², 0 morador(es))"
 }

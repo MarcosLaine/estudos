@@ -1,6 +1,4 @@
 /.cursor
-/Apartamento.class
-/App.class
-/Casa.class
-/Moradia.class
-/Pessoa.class
+*.class
+/bin/
+/target/

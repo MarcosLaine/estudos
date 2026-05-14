@@ -15,6 +15,8 @@ public class Casa extends Moradia {
         return "Casa";
     }
 
+
+    /*casa.resumo() = "Casa em Rua A, 10 (120 m², 0 morador(es)) — quintal: sim, porão: não" */
     @Override
     public String resumo() {
         return super.resumo()

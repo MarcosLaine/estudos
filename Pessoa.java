@@ -18,6 +18,11 @@ public class Pessoa {
         this.ehMorador = true;
     }
 
+    void desvincularMoradia(Moradia moradia){
+        this.ondeMora = null;
+        this.ehMorador = false;
+    }
+
     public String getNome() {
         return nome;
     }
